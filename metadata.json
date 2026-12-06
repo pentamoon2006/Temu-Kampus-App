@@ -1,0 +1,6 @@
+{
+  "name": "TemuKampus",
+  "description": "Hilang Dicari, Ditemukan Kembali — Portal barang hilang dan temuan mahasiswa Universitas Negeri Jakarta (UNJ).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
